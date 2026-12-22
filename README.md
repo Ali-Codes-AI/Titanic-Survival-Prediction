@@ -39,3 +39,7 @@ You'll need Python (I used 3.11).
    '''bash
    streamlit run app.py
    '''
+
+   # Titanic Survival Predictor
+
+**Live App:** [Yahan try karein](https://your-app-link.streamlit.app)
